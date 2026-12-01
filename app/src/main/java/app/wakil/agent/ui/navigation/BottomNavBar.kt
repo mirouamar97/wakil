@@ -5,6 +5,7 @@ import androidx.compose.material.icons.filled.Chat
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.List
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Work
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -21,6 +22,7 @@ fun BottomNavBar(navController: NavController) {
         Triple(NavRoute.Home.route, R.string.nav_home, Icons.Default.Home),
         Triple(NavRoute.Projects.route, R.string.nav_projects, Icons.Default.List),
         Triple(NavRoute.Chat.route, R.string.nav_chat, Icons.Default.Chat),
+        Triple(NavRoute.Jobs.route, R.string.nav_jobs, Icons.Default.Work),
         Triple(NavRoute.Settings.route, R.string.nav_settings, Icons.Default.Settings)
     )
 

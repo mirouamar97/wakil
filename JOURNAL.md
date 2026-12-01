@@ -30,3 +30,8 @@ Append-only log of what was merged or rejected, and why. The agent reads this be
 - Added JSON export and import with preview using `kotlinx.serialization`.
 - Expanded trilingual resources (`ar`, `fr`, `en`) to 111 keys with 100% parity and verified with `check_i18n.py`.
 - Pinned all dependencies in `gradle/libs.versions.toml` with Version Catalog.
+
+## JobRadar public-offer integration
+- Added a read-only Jobs tab to Wakil that loads public offers from the JobRadar Online `offers.json` endpoint.
+- Added URL validation, malformed-JSON handling, duplicate URL deduplication, and a 300-offer cap.
+- Offers open only through Android's external browser; this integration does not contact employers or access private JobRadar application data.

@@ -50,7 +50,15 @@
     <string name="nav_home">Accueil</string>
     <string name="nav_projects">Projets</string>
     <string name="nav_chat">Discussion</string>
+    <string name="nav_jobs">Offres</string>
     <string name="nav_settings">Réglages</string>
+
+    <!-- Intégration commune JobRadar -->
+    <string name="jobs_title">Offres JobRadar</string>
+    <string name="jobs_refresh">Actualiser</string>
+    <string name="jobs_open">Ouvrir l\'offre</string>
+    <string name="jobs_error">Impossible de charger les offres : %1$s</string>
+    <string name="jobs_metadata">%1$s · score %2$d/10</string>
 
     <!-- Command Center -->
     <string name="command_center_title">Centre de Commande</string>
