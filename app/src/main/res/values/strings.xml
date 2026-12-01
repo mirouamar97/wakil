@@ -50,7 +50,15 @@
     <string name="nav_home">Home</string>
     <string name="nav_projects">Projects</string>
     <string name="nav_chat">Chat</string>
+    <string name="nav_jobs">Jobs</string>
     <string name="nav_settings">Settings</string>
+
+    <!-- Shared JobRadar integration -->
+    <string name="jobs_title">JobRadar offers</string>
+    <string name="jobs_refresh">Refresh</string>
+    <string name="jobs_open">Open offer</string>
+    <string name="jobs_error">Could not load offers: %1$s</string>
+    <string name="jobs_metadata">%1$s · score %2$d/10</string>
 
     <!-- Command Center -->
     <string name="command_center_title">Command Center</string>

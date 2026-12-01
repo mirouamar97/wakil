@@ -16,6 +16,8 @@ import app.wakil.agent.ui.chat.ChatScreen
 import app.wakil.agent.ui.chat.ChatViewModel
 import app.wakil.agent.ui.home.CommandCenterScreen
 import app.wakil.agent.ui.home.CommandCenterViewModel
+import app.wakil.agent.ui.jobs.JobsScreen
+import app.wakil.agent.ui.jobs.JobsViewModel
 import app.wakil.agent.ui.navigation.BottomNavBar
 import app.wakil.agent.ui.navigation.NavRoute
 import app.wakil.agent.ui.projects.ProjectsScreen
@@ -35,6 +37,7 @@ class MainActivity : AppCompatActivity() {
     private val homeVm: CommandCenterViewModel by viewModels()
     private val projectsVm: ProjectsViewModel by viewModels()
     private val chatVm: ChatViewModel by viewModels()
+    private val jobsVm: JobsViewModel by viewModels()
     private val settingsVm: SettingsViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -58,6 +61,9 @@ class MainActivity : AppCompatActivity() {
                         }
                         composable(NavRoute.Chat.route) {
                             ChatScreen(chatVm)
+                        }
+                        composable(NavRoute.Jobs.route) {
+                            JobsScreen(jobsVm)
                         }
                         composable(NavRoute.Settings.route) {
                             SettingsScreen(settingsVm)
